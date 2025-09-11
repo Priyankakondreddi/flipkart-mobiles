@@ -1,0 +1,48 @@
+#parent{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: space-around;
+    font-size:22px;
+    font-family:tahoma;
+    border: 1px lightgray solid;
+    padding: 20px;
+}
+#child1{
+    width:20%;
+    padding:10px;
+    align-items:center;
+}
+#img{
+    height:400px;
+    width:350px;
+  transition: transform ease-in-out 0.3s;
+}
+#img:hover { 
+    transform: scale(1.2); 
+}
+#child2{
+    font-weight:70px;
+    align-items:center;
+    background-color: rgba(243, 242, 242, 0.952);  
+    padding:20px; 
+}
+#child2 p{
+    color:rgb(72, 70, 70);
+}
+#rating{
+    background-color: green;
+    color:white;
+    padding:5px;
+    font-weight:5px;
+}
+li::marker{
+    color:rgb(80, 78, 78)
+}
+#percent{
+    background-color:white;
+    color:rgb(3, 144, 3);
+}
+#p{
+    font-size:40px;
+    font-weight:3px;
+}
